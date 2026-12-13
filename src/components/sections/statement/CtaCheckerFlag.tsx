@@ -85,7 +85,7 @@ const CtaCheckerFlag = ({ title, primaryCta, secondaryCta, ariaLabel, className 
         <motion.div
           initial={reduce ? false : { opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "" }}
+          viewport={{ once: true, margin: "0px 0px -15% 0px" }}
           transition={{ duration: 0.8, ease: kit.ease, delay: 0.12 }}
           className="mt-[clamp(1.75rem,3vw,2rem)] flex w-full flex-col gap-3 sm:w-auto sm:flex-row sm:items-center sm:justify-center"
         >

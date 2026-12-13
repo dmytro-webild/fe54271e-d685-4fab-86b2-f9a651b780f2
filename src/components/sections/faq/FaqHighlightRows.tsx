@@ -44,7 +44,7 @@ const FaqHighlightRows = ({ title, items, ariaLabel, className }: FaqHighlightRo
                 key={index}
                 initial={reduce ? false : { opacity: 0, y: kit.distance }}
                 whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, margin: "" }}
+                viewport={{ once: true, margin: "0px 0px -8% 0px" }}
                 transition={{ duration: 0.8, ease: kit.ease, delay: Math.min(index, 5) * 0.06 }}
                 className="group relative"
               >
