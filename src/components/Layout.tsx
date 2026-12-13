@@ -11,66 +11,82 @@ export default function Layout() {
           navItems={[
             {
               name: "Home",
-              href: "#home"
+              href: "/"
             },
             {
-              name: "Services",
-              href: "#services"
+              name: "Spray Shop & Services",
+              href: "/services"
             },
             {
-              name: "Our Work",
-              href: "#gallery"
+              name: "Directions & Contact",
+              href: "/contact"
             },
             {
-              name: "Reviews",
-              href: "#testimonial-highlight-skip"
-            },
-            {
-              name: "Contact",
-              href: "#cta-checker-flag-1"
+              name: "About Us",
+              href: "/about"
             }
           ]}
           cta={{
-            text: "Call (718) 693-9913",
-            href: "tel:(718) 693-9913"
+            text: "Call Now: (718) 693-9913",
+            href: "tel:+17186939913"
           }}
           socials={[
             {
               text: "Directions",
-              href: "#cta-checker-flag-1"
+              href: "/contact"
             },
             {
               text: "Call Us",
-              href: "tel:(718) 693-9913"
+              href: "tel:+17186939913"
             }
           ]}
         />
       </header>
-      <main className="flex-grow" data-button="yellow" data-card="rule" data-pattern="rails">
+
+      <main className="flex-grow pb-16 lg:pb-0" data-button="yellow" data-card="rule" data-pattern="rails">
         <Outlet />
       </main>
+
+      {/* Sticky Mobile Bottom Bar */}
+      <div className="fixed bottom-0 left-0 right-0 z-[60] flex items-center justify-between gap-3 p-3 bg-deep/95 backdrop-blur-md border-t border-border lg:hidden shadow-2xl">
+        <a
+          href="tel:+17186939913"
+          className="flex-1 text-center py-2.5 px-3 bg-primary text-primary-foreground font-bold uppercase tracking-wider rounded-[var(--radius-button)] text-xs sm:text-sm shadow-md transition-transform active:scale-95"
+        >
+          Call (718) 693-9913
+        </a>
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=10+Erasmus+St,+Brooklyn,+NY+11226"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex-1 text-center py-2.5 px-3 bg-secondary text-secondary-foreground font-bold uppercase tracking-wider rounded-[var(--radius-button)] text-xs sm:text-sm border border-border shadow-md transition-transform active:scale-95"
+        >
+          Directions
+        </a>
+      </div>
+
       <footer data-webild-section="Footer" data-section="footer">
         <FooterColumnLines
-          brand="Major Queens Body & Fender Corp"
+          brand="Major Queens Body & Fender"
           columns={[
             {
               title: "Navigation",
               links: [
                 {
                   text: "Home",
-                  href: "#home"
+                  href: "/"
                 },
                 {
-                  text: "Services",
-                  href: "#services"
+                  text: "Spray Shop & Services",
+                  href: "/services"
                 },
                 {
-                  text: "Our Work",
-                  href: "#gallery"
+                  text: "Directions & Contact",
+                  href: "/contact"
                 },
                 {
-                  text: "Reviews",
-                  href: "#testimonial-highlight-skip"
+                  text: "About Us",
+                  href: "/about"
                 }
               ]
             },
@@ -82,8 +98,8 @@ export default function Layout() {
                   href: "https://maps.google.com/?q=10+Erasmus+St,+Brooklyn,+NY+11226"
                 },
                 {
-                  text: "Mon-Fri 8:00 AM - 5:00 PM",
-                  href: "#cta-checker-flag-1"
+                  text: "Just 2 Blocks Off Church Ave",
+                  href: "/contact"
                 }
               ]
             },
@@ -91,19 +107,19 @@ export default function Layout() {
               title: "Contact",
               links: [
                 {
-                  text: "info@majorqueensbodyfender.com",
-                  href: "mailto:info@majorqueensbodyfender.com"
+                  text: "Call: (718) 693-9913",
+                  href: "tel:+17186939913"
                 },
                 {
-                  text: "(718) 693-9913",
-                  href: "tel:7186939913"
+                  text: "Get Directions",
+                  href: "/contact"
                 }
               ]
             }
           ]}
           credit={{
             text: "© 2026 Major Queens Body & Fender Corp. All rights reserved.",
-            href: "#home"
+            href: "/"
           }}
           legalLinks={[
             {
