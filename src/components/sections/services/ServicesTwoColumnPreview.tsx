@@ -25,7 +25,7 @@ export default function ServicesTwoColumnPreview() {
             <div className="flex flex-col gap-6">
               <div className="relative h-56 sm:h-64 w-full overflow-hidden rounded-[var(--radius-image)]">
                 <Media
-                  src="https://img.b2bpic.net/free-photo/service-worker-painting-car-auto-service_23-2149487006.jpg"
+                  src="https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797185546257-xdgmuase.jpg"
                   alt="Professional Spray Shop and Paint Booth"
                   className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105 brightness-[0.9]"
                 />
