@@ -54,7 +54,7 @@ export default function HomePage() {
               imageAlt: "Car being taking care of in workshop"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/female-auto-repairer-working-shop-car_23-2150170030.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797186116905-unk6qxts.jpg",
               imageAlt: "Auto repairer working in the shop on a car"
             },
             {
