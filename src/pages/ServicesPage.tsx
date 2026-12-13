@@ -2,7 +2,7 @@ import Reveal from "@/components/kit/Reveal";
 import Media from "@/components/kit/Media";
 import NickhoRollLabel from "@/components/kit/NickhoRollLabel";
 import CtaCheckerFlag from "@/components/sections/statement/CtaCheckerFlag";
-import { CheckCircle2, Paintbrush, Wrench, Shield, Sparkles } from "lucide-react";
+import { CheckCircle2, Paintbrush, Wrench, Shield, Sparkles, Truck } from "lucide-react";
 
 export default function ServicesPage() {
   const sprayShopServices = [
@@ -51,13 +51,18 @@ export default function ServicesPage() {
     },
     {
       title: "Insurance Claim Collision Work",
-      description: "We work directly with insurance providers to streamline estimates, paperwork, and complete accident repairs.",
+      description: "We work directly with ALL insurance providers for estimates, paperwork, and complete accident repairs.                                                                            • State Farm\n• Progressive\n• GEICO , etc.",
       highlights: ["Direct insurance billing", "Detailed photo estimates", "No-hassle claim handling"]
     },
     {
       title: "Post-Accident Restoration",
       description: "Complete end-to-end auto restoration including body alignment, mechanical checks, replacement trim, and final paint finish.",
       highlights: ["Comprehensive safety checks", "Complete fit & finish test", "Road-ready delivery"]
+    },
+    {
+      title: "Emergency Towing Service",
+      description: "Prompt towing and vehicle pickup to haul your damaged or non-drivable car directly to our Flatbush shop.",
+      highlights: ["Direct shop delivery", "Accident scene recovery", "Safe vehicle transport"]
     }
   ];
 
@@ -192,7 +197,7 @@ export default function ServicesPage() {
                   <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] uppercase tracking-wide text-white">
                     {service.title}
                   </h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed">
+                  <p className="text-sm text-muted-foreground leading-relaxed whitespace-pre-line">
                     {service.description}
                   </p>
                 </div>
@@ -206,6 +211,27 @@ export default function ServicesPage() {
               </Reveal>
             ))}
           </div>
+
+          {/* Towing Service Callout Box */}
+          <Reveal variant="up" delay={0.3} className="bg-card border border-accent/40 rounded-[var(--radius-card)] p-6 sm:p-8 flex flex-col sm:flex-row items-center justify-between gap-6 shadow-xl relative overflow-hidden">
+            <div className="flex items-center gap-4">
+              <div className="p-3.5 bg-accent/10 border border-accent/30 rounded-full text-accent shrink-0">
+                <Truck className="w-6 h-6" />
+              </div>
+              <div className="flex flex-col gap-1 text-left">
+                <span className="text-accent font-bold text-xs uppercase tracking-wider">Vehicle Transport</span>
+                <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] uppercase text-white">
+                  Towing Service Available
+                </h3>
+                <p className="text-sm text-muted-foreground max-w-xl">
+                  Need assistance bringing your damaged or non-drivable car to our shop? We offer prompt towing services to bring your vehicle safely to 10 Erasmus St.
+                </p>
+              </div>
+            </div>
+            <a href="tel:+17186939913" className="btn-primary group shrink-0 w-full sm:w-auto text-center">
+              <NickhoRollLabel text="Call for Towing: (718) 693-9913" />
+            </a>
+          </Reveal>
         </div>
       </section>
 
