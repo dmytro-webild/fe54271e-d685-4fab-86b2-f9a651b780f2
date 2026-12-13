@@ -70,7 +70,7 @@ export default function HomePage() {
               imageAlt: "Man spraying paint on car door"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/side-rear-view-mirror_1339-3040.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797186700118-w1wrz8bi.jpg",
               imageAlt: "Side rear-view mirror of painted car"
             }
           ]}
