@@ -91,7 +91,7 @@ export default function HomePage() {
               imageAlt: "Customer reviewing paperwork with mechanic"
             },
             {
-              name: "Hannah Morales",
+              name: "nicklita nelson",
               role: "Church Ave Resident",
               quote: "I was very *pleased* with my car when I got it. I took my car In for A *dent and scratch REPAIR.* It was brand new again. I am recommending this place if *anyone* needs any mechanical needs.",
               imageSrc: "https://img.b2bpic.net/free-photo/female-mechanic-white-shirt-coverall-repairing-engine_7502-4404.jpg",
