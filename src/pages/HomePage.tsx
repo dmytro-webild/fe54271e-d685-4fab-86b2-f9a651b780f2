@@ -66,7 +66,7 @@ export default function HomePage() {
               imageAlt: "Wrapping and masking car for spray painting"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/man-spraying-powder-paint-car-door-side-view_23-2149714301.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797186542400-kmrp7yaz.png",
               imageAlt: "Man spraying paint on car door"
             },
             {
