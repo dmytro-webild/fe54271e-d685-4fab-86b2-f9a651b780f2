@@ -50,7 +50,7 @@ export default function HomePage() {
           title="Craftsmanship Gallery"
           items={[
             {
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797185949919-40qk6hjj.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797186683379-pt85fclx.png",
               imageAlt: "Car being taking care of in workshop"
             },
             {
