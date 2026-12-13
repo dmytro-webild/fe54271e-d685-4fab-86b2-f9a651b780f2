@@ -23,7 +23,7 @@ export default function HomePage() {
               label: "Factory Color Match"
             }
           ]}
-          imageSrc="https://img.b2bpic.net/free-photo/service-worker-painting-car-auto-service_23-2149487006.jpg"
+          imageSrc="https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797185402371-2kehivy2.jpg"
           imageAlt="Service worker painting car in auto service"
           primaryButton={{
             text: "Call Now: (718) 693-9913",
