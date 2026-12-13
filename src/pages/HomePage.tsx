@@ -113,10 +113,6 @@ export default function HomePage() {
           title="Frequently Asked Questions"
           items={[
             {
-              title: "What is your business schedule and operating hours?",
-              description: "We are open Monday through Saturday from 8:00 AM to 7:00 PM. We are closed on Sundays."
-            },
-            {
               title: "Where is Major Queens Body & Fender located?",
               description: "We are located at 10 Erasmus St, Brooklyn, NY 11226 — just two blocks off Church Avenue in Flatbush for easy drop-offs and shop access."
             },

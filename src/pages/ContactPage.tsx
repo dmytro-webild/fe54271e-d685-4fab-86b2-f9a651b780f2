@@ -75,8 +75,8 @@ export default function ContactPage() {
                     </div>
                     <div className="flex flex-col gap-1">
                       <span className="text-xs uppercase tracking-wider text-muted-foreground font-bold">Hours of Operation</span>
-                      <p className="text-foreground text-sm font-semibold">Monday – Saturday: 8:00 AM – 7:00 PM</p>
-                      <p className="text-xs text-muted-foreground">Sunday: Closed</p>
+                      <p className="text-foreground text-sm font-semibold">Monday – Friday: 8:00 AM – 5:00 PM</p>
+                      <p className="text-xs text-muted-foreground">Saturday – Sunday: Closed</p>
                     </div>
                   </div>
                 </div>
