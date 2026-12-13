@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Anton&family=Arimo:wght@400;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Anton&family=Arimo:wght@400;700&family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -37,8 +37,8 @@
   --input: #1a2332;
   --ring: var(--primary-cta);
 
-  --font-heading: "Anton", Impact, "Arial Narrow", sans-serif;
-  --font-body: "Arimo", Helvetica, Arial, sans-serif;
+  --font-heading: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
+  --font-body: "Inter", Helvetica, Arial, sans-serif;
   --heading-weight: 400;
   --heading-tracking: 0em;
   --heading-leading: 1.1;
@@ -126,14 +126,14 @@
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Arimo", Helvetica, Arial, sans-serif;
+    font-family: "Inter", Helvetica, Arial, sans-serif;
     font-weight: 400;
     line-height: 1.4;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Anton", Impact, "Arial Narrow", sans-serif;
+    font-family: "Bebas Neue", Impact, "Arial Narrow", sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
