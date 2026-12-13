@@ -51,7 +51,7 @@ export default function ServicesPage() {
     },
     {
       title: "Insurance Claim Collision Work",
-      description: "We work directly with insurance providers to streamline estimates, paperwork, and complete accident repairs.",
+      description: "We work directly with ALL insurance providers for estimates, paperwork, and complete accident repairs.                                                                            • State Farm\n• Progressive\n• GEICO , etc.",
       highlights: ["Direct insurance billing", "Detailed photo estimates", "No-hassle claim handling"]
     },
     {
@@ -192,7 +192,7 @@ export default function ServicesPage() {
                   <h3 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] uppercase tracking-wide text-white">
                     {service.title}
                   </h3>
-                  <p className="text-sm text-muted-foreground leading-relaxed">
+                  <p className="text-sm text-muted-foreground leading-relaxed whitespace-pre-line">
                     {service.description}
                   </p>
                 </div>
