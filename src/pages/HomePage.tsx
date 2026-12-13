@@ -58,7 +58,7 @@ export default function HomePage() {
               imageAlt: "Auto repairer working in the shop on a car"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/headlight-lamp-car_1339-3081.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797186957731-2kmoz7oq.png",
               imageAlt: "Close up of restored car headlight"
             },
             {
