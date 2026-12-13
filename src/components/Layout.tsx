@@ -1,54 +1,16 @@
 import { Outlet } from "react-router-dom";
-import NavbarYellowTile from "@/components/navbars/NavbarYellowTile";
+import Header from "@/components/Header";
+import MobileBottomBar from "@/components/MobileBottomBar";
 import FooterColumnLines from "@/components/sections/footer/FooterColumnLines";
 
 export default function Layout() {
   return (
-    <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="yellow" data-card="rule" data-pattern="rails">
-      <header data-webild-section="Header">
-        <NavbarYellowTile
-          brand="Major Queens Body & Fender"
-          navItems={[
-            {
-              name: "Home",
-              href: "#home"
-            },
-            {
-              name: "Services",
-              href: "#services"
-            },
-            {
-              name: "Our Work",
-              href: "#gallery"
-            },
-            {
-              name: "Reviews",
-              href: "#testimonial-highlight-skip"
-            },
-            {
-              name: "Contact",
-              href: "#cta-checker-flag-1"
-            }
-          ]}
-          cta={{
-            text: "Call (718) 693-9913",
-            href: "tel:(718) 693-9913"
-          }}
-          socials={[
-            {
-              text: "Directions",
-              href: "#cta-checker-flag-1"
-            },
-            {
-              text: "Call Us",
-              href: "tel:(718) 693-9913"
-            }
-          ]}
-        />
-      </header>
-      <main className="flex-grow" data-button="yellow" data-card="rule" data-pattern="rails">
+    <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground pb-20 lg:pb-0">
+      <Header />
+      <main className="flex-grow">
         <Outlet />
       </main>
+
       <footer data-webild-section="Footer" data-section="footer">
         <FooterColumnLines
           brand="Major Queens Body & Fender Corp"
@@ -58,61 +20,72 @@ export default function Layout() {
               links: [
                 {
                   text: "Home",
-                  href: "#home"
+                  href: "/"
                 },
                 {
-                  text: "Services",
-                  href: "#services"
+                  text: "Spray Shop & Services",
+                  href: "/services"
                 },
                 {
-                  text: "Our Work",
-                  href: "#gallery"
+                  text: "Directions & Contact",
+                  href: "/contact"
                 },
                 {
-                  text: "Reviews",
-                  href: "#testimonial-highlight-skip"
+                  text: "About Us",
+                  href: "/about"
                 }
               ]
             },
             {
-              title: "Visit Us",
+              title: "Visit Us (Flatbush)",
               links: [
                 {
                   text: "10 Erasmus St, Brooklyn, NY 11226",
-                  href: "https://maps.google.com/?q=10+Erasmus+St,+Brooklyn,+NY+11226"
+                  href: "https://www.google.com/maps/search/?api=1&query=10+Erasmus+St,+Brooklyn,+NY+11226"
+                },
+                {
+                  text: "Just 2 Blocks Off Church Ave",
+                  href: "/contact"
                 },
                 {
                   text: "Mon-Fri 8:00 AM - 5:00 PM",
-                  href: "#cta-checker-flag-1"
+                  href: "/contact"
                 }
               ]
             },
             {
-              title: "Contact",
+              title: "Contact Shop",
               links: [
                 {
-                  text: "info@majorqueensbodyfender.com",
-                  href: "mailto:info@majorqueensbodyfender.com"
+                  text: "(718) 693-9913",
+                  href: "tel:+17186939913"
                 },
                 {
-                  text: "(718) 693-9913",
-                  href: "tel:7186939913"
+                  text: "Get Directions (Google)",
+                  href: "https://www.google.com/maps/search/?api=1&query=10+Erasmus+St,+Brooklyn,+NY+11226"
+                },
+                {
+                  text: "Get Directions (Apple)",
+                  href: "https://maps.apple.com/?q=10+Erasmus+St,+Brooklyn,+NY+11226"
                 }
               ]
             }
           ]}
           credit={{
             text: "© 2026 Major Queens Body & Fender Corp. All rights reserved.",
-            href: "#home"
+            href: "/"
           }}
           legalLinks={[
             {
-              text: "Privacy policy",
+              text: "Privacy Policy",
               href: "#"
             }
           ]}
         />
       </footer>
+
+      {/* Sticky Mobile Bar for drivers on the road */}
+      <MobileBottomBar />
     </div>
   );
 }
