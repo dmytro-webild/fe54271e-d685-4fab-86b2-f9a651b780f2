@@ -1,7 +1,7 @@
 import Reveal from "@/components/kit/Reveal";
 import Media from "@/components/kit/Media";
 import NickhoRollLabel from "@/components/kit/NickhoRollLabel";
-import { Paintbrush, Wrench } from "lucide-react";
+import { Paintbrush, Wrench, Truck } from "lucide-react";
 
 export default function ServicesTwoColumnPreview() {
   return (
@@ -106,6 +106,24 @@ export default function ServicesTwoColumnPreview() {
             </a>
           </Reveal>
         </div>
+
+        {/* Towing Service Callout Box */}
+        <Reveal variant="up" delay={0.3} className="bg-card border border-border rounded-[var(--radius-card)] p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+          <div className="flex items-center gap-3.5">
+            <div className="p-2.5 bg-accent/10 border border-accent/20 rounded-full text-accent shrink-0">
+              <Truck className="w-5 h-5" />
+            </div>
+            <div className="flex flex-col gap-0.5">
+              <span className="text-xs font-bold uppercase tracking-wider text-accent">Towing Service Available</span>
+              <p className="text-xs sm:text-sm text-foreground/90 font-medium">
+                We provide towing assistance to bring your damaged vehicle safely to our Flatbush shop.
+              </p>
+            </div>
+          </div>
+          <a href="tel:+17186939913" className="btn-secondary group shrink-0 text-xs sm:text-sm">
+            <NickhoRollLabel text="Call (718) 693-9913" />
+          </a>
+        </Reveal>
       </div>
     </section>
   );
