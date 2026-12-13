@@ -98,7 +98,7 @@ export default function HomePage() {
               imageAlt: "Female mechanic in white shirt and coverall"
             },
             {
-              name: "Kevin Carter",
+              name: "JiM G",
               role: "Local Brooklyn Driver",
               quote: "Excellent collision repair. Very clear explanations of what was needed and *fair prices*.",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797187629039-rv3xqs07.jpg",
