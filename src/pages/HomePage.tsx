@@ -84,7 +84,7 @@ export default function HomePage() {
           interval={6000}
           items={[
             {
-              name: "Liam Foster",
+              name: "rueben martinez",
               role: "Flatbush Driver",
               quote: "Excellent *professional* service. Very *clear* explanations of what was needed and *fair prices.*",
               imageSrc: "https://img.b2bpic.net/free-photo/happy-woman-signing-paperwork-auto-repair-shop-looking-camera_637285-11547.jpg",
