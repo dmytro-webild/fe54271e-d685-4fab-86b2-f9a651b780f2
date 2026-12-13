@@ -12,7 +12,7 @@ export default function HomePage() {
       <div id="home" data-webild-section="HeroStatsTakeover" data-webild-section-id="HeroStatsTakeover-1" data-section="home">
         <HeroStatsTakeover
           title="Expert Collision Repair, Auto Body & Custom Spray Shop — Just 2 Blocks Off Church Avenue."
-          description="Full-body resprays, precision fender, and collision restoration for Brooklyn drivers. Easy access right off Church Ave in Flatbush. "
+          description="Full-body resprays, precision fender, and collision restoration for Brooklyn drivers. Easy access right off Church Ave in Flatbush."
           stats={[
             {
               value: "20+",
