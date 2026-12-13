@@ -100,7 +100,7 @@ export default function HomePage() {
             {
               name: "JiM G",
               role: "Local Brooklyn Driver",
-              quote: "Great service and fair pricing. Derek is the manager and he was *awesome* kept me in the loop of the repairs and gave me a very fair price. He does business the right way. I strongly recommend Major Queens Body &Fender!",
+              quote: "Great service and fair pricing. Derek is the manager and he was *awesome* kept me in the loop of the repairs and gave me a very fair price. *He does business the right way.* I strongly recommend *Major Queens Body &Fender!*",
               imageSrc: "https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797187629039-rv3xqs07.jpg",
               imageAlt: "Mechanics repairing a car in the workshop"
             }
