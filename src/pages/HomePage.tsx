@@ -93,7 +93,7 @@ export default function HomePage() {
             {
               name: "Hannah Morales",
               role: "Church Ave Resident",
-              quote: "*Reliable, honest*, and experienced team that matched my factory paint perfectly.",
+              quote: "I was very *pleased* with my car when I got it. I took my car In for A *dent and scratch REPAIR.* It was brand new again. I am recommending this place if *anyone* needs any mechanical needs.",
               imageSrc: "https://img.b2bpic.net/free-photo/female-mechanic-white-shirt-coverall-repairing-engine_7502-4404.jpg",
               imageAlt: "Female mechanic in white shirt and coverall"
             },
