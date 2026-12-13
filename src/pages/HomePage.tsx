@@ -86,7 +86,7 @@ export default function HomePage() {
             {
               name: "Liam Foster",
               role: "Flatbush Driver",
-              quote: "Been coming here for years, *impeccable work* and great customer service on Erasmus St!",
+              quote: "Excellent *professional* service. Very *clear* explanations of what was needed and *fair prices.*",
               imageSrc: "https://img.b2bpic.net/free-photo/happy-woman-signing-paperwork-auto-repair-shop-looking-camera_637285-11547.jpg",
               imageAlt: "Customer reviewing paperwork with mechanic"
             },
