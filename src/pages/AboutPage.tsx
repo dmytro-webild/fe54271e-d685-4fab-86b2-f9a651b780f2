@@ -66,7 +66,7 @@ export default function AboutPage() {
               <Award className="w-4 h-4" /> Dedicated Brooklyn Auto Body Craftsmanship
             </div>
             <h2 className="font-[family-name:var(--font-heading)] text-[length:var(--text-h1)] uppercase leading-tight">
-              Real Workmanship Over Rushed Repairs
+              Real Work                             Over Rushed Repairs
             </h2>
             <p className="text-[length:var(--text-body)] text-muted-foreground leading-relaxed">
               In an industry often dominated by quick turnarounds and cut corners, Major Queens Body & Fender stands apart. We treat every vehicle that enters our Erasmus Street shop as if it were our own.
