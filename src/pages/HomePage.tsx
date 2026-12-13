@@ -62,7 +62,7 @@ export default function HomePage() {
               imageAlt: "Close up of restored car headlight"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-hand-wrapping-car-with-blue-cover_23-2149385686.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797186832094-5lkzjz7y.jpg",
               imageAlt: "Wrapping and masking car for spray painting"
             },
             {
