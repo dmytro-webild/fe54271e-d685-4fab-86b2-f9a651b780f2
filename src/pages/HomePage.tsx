@@ -101,7 +101,7 @@ export default function HomePage() {
               name: "Kevin Carter",
               role: "Local Brooklyn Driver",
               quote: "Excellent collision repair. Very clear explanations of what was needed and *fair prices*.",
-              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797187323457-cb8bpbwd.png",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797187643637-ukvusntn.jpg",
               imageAlt: "Mechanics repairing a car in the workshop"
             }
           ]}
