@@ -50,7 +50,7 @@ export default function HomePage() {
           title="Craftsmanship Gallery"
           items={[
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580570.jpg",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3NHvszAFTrBkbsCbiJqWTXgB8g3/uploaded-1797185949919-40qk6hjj.jpg",
               imageAlt: "Car being taking care of in workshop"
             },
             {
