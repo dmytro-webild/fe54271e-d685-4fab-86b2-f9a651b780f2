@@ -1,8 +1,6 @@
-import HeroStatsTakeover from "@/components/sections/hero/HeroStatsTakeover";
-import FeaturesRideAlongRows from "@/components/sections/features/FeaturesRideAlongRows";
-import PricingLineColumns from "@/components/sections/pricing/PricingLineColumns";
-import TeamSaturateCards from "@/components/sections/team/TeamSaturateCards";
-import GalleryRadialArc from "@/components/sections/gallery/GalleryRadialArc";
+import { Link } from "react-router-dom";
+import { Phone, Navigation, MapPin, CheckCircle2, ArrowRight, Paintbrush, Hammer, Sparkles } from "lucide-react";
+import SpeedometerAnimation from "@/components/ui/SpeedometerAnimation";
 import TestimonialHighlightSkip from "@/components/sections/testimonial/TestimonialHighlightSkip";
 import FaqHighlightRows from "@/components/sections/faq/FaqHighlightRows";
 import CtaCheckerFlag from "@/components/sections/statement/CtaCheckerFlag";
@@ -10,306 +8,324 @@ import CtaCheckerFlag from "@/components/sections/statement/CtaCheckerFlag";
 export default function HomePage() {
   return (
     <>
-      <div id="home" data-webild-section="HeroStatsTakeover" data-webild-section-id="HeroStatsTakeover-1" data-section="home">
-        <HeroStatsTakeover
-          title="Car Deserves To Look Its Best"
-          description="Quality body work, honest pricing, and clear communication from experienced professionals on Erasmus Street."
-          stats={[
-            {
-              value: "20+",
-              label: "Years Service"
-            },
-            {
-              value: "100%",
-              label: "Honest Repair"
-            }
-          ]}
-          imageSrc="https://img.b2bpic.net/free-photo/service-worker-painting-car-auto-service_23-2149487006.jpg"
-          imageAlt="car door being painted"
-          primaryButton={{
-            text: "Request Estimate",
-            href: "#cta-checker-flag-1"
-          }}
-          secondaryButton={{
-            text: "Call Our Shop",
-            href: "tel:7186939913"
-          }}
-        />
-      </div>
+      {/* ─── Hero Section (Above the Fold) ─── */}
+      <section id="hero" className="relative pt-10 pb-16 sm:py-20 bg-gradient-to-b from-[#080b10] via-[#0d1117] to-[#080b10] overflow-hidden border-b border-neutral-800/80">
+        {/* Background ambient lighting & grid overlay */}
+        <div className="absolute inset-0 pointer-events-none opacity-20 bg-[radial-gradient(#d4af37_1px,transparent_1px)] [background-size:24px_24px]" />
+        <div className="absolute top-0 right-1/4 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
 
-      <div id="services" data-webild-section="FeaturesRideAlongRows" data-webild-section-id="FeaturesRideAlongRows-1" data-section="services" data-scene>
-        <FeaturesRideAlongRows
-          title="Collision and auto body craftsmanship"
-          items={[
-            {
-              title: "Collision Repair",
-              description: "Complete structural alignment, frame straightening, and panel restoration after an accident.",
-              meta: "Brooklyn Shop",
-              href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/service-worker-painting-car-auto-service_23-2149486995.jpg",
-              imageAlt: "Service worker painting car in auto service"
-            },
-            {
-              title: "Dent Removal",
-              description: "Precision body repairs to eliminate minor dings, surface creases, and deep dents.",
-              meta: "Expert Service",
-              href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-photo-restored-retro-car-door-stylish-tuned-old-car_613910-20516.jpg",
-              imageAlt: "restored retro car door handle"
-            },
-            {
-              title: "Scratch Repair",
-              description: "Buffing, refinishing, and clear coat restoration to erase surface scratches cleanly.",
-              meta: "Quality Finish",
-              href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/man-spraying-powder-paint-car-door-side-view_23-2149714301.jpg",
-              imageAlt: "Man spraying powder paint on car door side view"
-            },
-            {
-              title: "Fender Repair",
-              description: "Restoring bent, cracked, or misaligned auto fenders for seamless factory fit.",
-              meta: "Precision Fit",
-              href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-male-mechanic-checking-car-back_23-2148327510.jpg",
-              imageAlt: "mechanic working on car body"
-            },
-            {
-              title: "Auto Body Painting",
-              description: "Computerized color matching and premium spray refinishing for full body panels.",
-              meta: "Exact Color Match",
-              href: "#cta-checker-flag-1",
-              imageSrc: "https://img.b2bpic.net/free-photo/male-mechanic-working-auto-repair-shop-car_23-2150376958.jpg",
-              imageAlt: "Male mechanic working in auto repair shop on car"
-            }
-          ]}
-          viewText="Details"
-        />
-      </div>
+        <div className="w-[var(--container)] mx-auto relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            
+            {/* Left Column: Headlines & Call to Actions */}
+            <div className="lg:col-span-7 flex flex-col items-start space-y-6">
+              {/* Badge Callout */}
+              <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-mono font-semibold tracking-wider uppercase">
+                <MapPin className="w-3.5 h-3.5" /> FLATBUSH, BROOKLYN • ERASMUS ST
+              </div>
 
-      <div id="pricing-line-columns" data-webild-section="PricingLineColumns" data-webild-section-id="PricingLineColumns-1" data-section="pricing-line-columns">
-        <PricingLineColumns
-          title="Transparent Brooklyn Repair Pricing"
-          ariaLabel="Auto body repair pricing and estimate options"
-          items={[
-            {
-              name: "Free Estimate",
-              price: "$0",
-              period: "per vehicle",
-              description: "Comprehensive visual inspection and clear written cost breakdown before any repair begins.",
-              features: [
-                "In-person shop inspection",
-                "Detailed written quote",
-                "Clear repair explanations",
-                "No obligation"
-              ],
-              cta: {
-                text: "Get Estimate",
-                href: "#cta-checker-flag-1"
-              },
-              featured: false
-            },
-            {
-              name: "Dent & Scratch",
-              price: "Quote",
-              period: "per repair",
-              description: "Precision paintless dent removal and scratch touch-ups for minor vehicle exterior damage.",
-              features: [
-                "Paintless dent repair",
-                "Color match touch-up",
-                "Surface panel buffing",
-                "Fast shop turnaround"
-              ],
-              cta: {
-                text: "Contact Shop",
-                href: "#cta-checker-flag-1"
-              },
-              featured: true
-            },
-            {
-              name: "Major Collision",
-              price: "Quote",
-              period: "per project",
-              description: "Complete structural, fender, and body restoration with honest pricing and experienced technicians.",
-              features: [
-                "Fender and body repair",
-                "Structural realignment",
-                "Full paint matching",
-                "Direct communication"
-              ],
-              cta: {
-                text: "Call Shop",
-                href: "#cta-checker-flag-1"
-              },
-              featured: false
-            }
-          ]}
-        />
-      </div>
+              {/* Main Headline */}
+              <h1 className="font-[family-name:var(--font-heading)] text-4xl sm:text-5xl lg:text-6xl uppercase tracking-tight text-foreground leading-[1.05]">
+                Expert Collision Repair, Auto Body & Custom Spray Shop — <span className="text-amber-400">Just 2 Blocks Off Church Avenue.</span>
+              </h1>
 
-      <div id="team-saturate-cards" data-webild-section="TeamSaturateCards" data-webild-section-id="TeamSaturateCards-1" data-section="team-saturate-cards">
-        <TeamSaturateCards
-          title="Our Brooklyn Repair Team"
-          items={[
-            {
-              name: "Liam Foster",
-              role: "Master Collision Tech",
-              imageSrc: "https://img.b2bpic.net/free-photo/happy-mechanic-standing-repair-garage_1170-1600.jpg",
-              imageAlt: "Happy mechanic standing at repair garage"
-            },
-            {
-              name: "Hannah Morales",
-              role: "Service Advisor",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-woman-car-showroom-choosing-car_1303-19785.jpg",
-              imageAlt: "Young woman in a car showroom choosing a car"
-            },
-            {
-              name: "Kevin Carter",
-              role: "Auto Body Specialist",
-              imageSrc: "https://img.b2bpic.net/free-photo/car-mechanic-uniform-handling-engine-pistons_23-2147897829.jpg",
-              imageAlt: "Car mechanic in uniform handling engine pistons"
-            },
-            {
-              name: "Imogen Henderson",
-              role: "Customer Service Lead",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-woman-blue-uniform-posing-with-clipboard-pencil_114579-49094.jpg",
-              imageAlt: "Young woman in blue uniform posing with clipboard and pencil . "
-            },
-            {
-              name: "James Patel",
-              role: "Paint Finish Specialist",
-              imageSrc: "https://img.b2bpic.net/free-photo/man-wearing-protective-equipment-high-angle_23-2149714275.jpg",
-              imageAlt: "mechanic holding paint spray gun"
-            },
-            {
-              name: "Megan Hayes",
-              role: "Repair Coordinator",
-              imageSrc: "https://img.b2bpic.net/free-photo/middle-aged-delivery-woman-blue-uniform-cap-holding-clipboard-pencil-looking-confused-very-anxious-standing-pink-wall_141793-64499.jpg",
-              imageAlt: "Middle aged delivery woman in blue uniform and cap holding clipboard and pencil looking confused and very anxious standing over pink wall"
-            }
-          ]}
-        />
-      </div>
+              {/* Subheadline */}
+              <p className="text-base sm:text-lg text-neutral-300 leading-relaxed max-w-2xl font-sans">
+                Factory-grade computerized paint matching, full-body resprays, and precision fender and collision restoration for Brooklyn drivers. Easy access right off Church Ave in Flatbush.
+              </p>
 
-      <div id="gallery" data-webild-section="GalleryRadialArc" data-webild-section-id="GalleryRadialArc-1" data-section="gallery" data-gallery>
-        <GalleryRadialArc
-          title="Gallery"
-          items={[
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580570.jpg",
-              imageAlt: "Car being taking care of in workshop"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/female-auto-repairer-working-shop-car_23-2150170030.jpg",
-              imageAlt: "Female auto repairer working in the shop on a car"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/headlight-lamp-car_1339-3081.jpg",
-              imageAlt: "close up of car headlight"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/carpentry-concept_23-2147773410.jpg",
-              imageAlt: "Carpentry concept"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-hand-wrapping-car-with-blue-cover_23-2149385686.jpg",
-              imageAlt: "High angle hand wrapping car with blue cover"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/man-with-tattoos-producing-craft-beer_23-2148110879.jpg",
-              imageAlt: "Man with tattoos producing craft beer"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/car-being-taking-care-workshop_23-2149580555.jpg",
-              imageAlt: "Car being taking care of in workshop"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/side-rear-view-mirror_1339-3040.jpg",
-              imageAlt: "side rear-view mirror of car"
-            }
-          ]}
-        />
-      </div>
+              {/* Primary & Secondary Action CTAs */}
+              <div className="flex flex-wrap items-center gap-4 pt-2">
+                <a
+                  href="tel:+17186939913"
+                  className="px-6 py-3.5 rounded bg-amber-500 hover:bg-amber-400 text-black font-extrabold text-sm uppercase tracking-wider flex items-center gap-2 shadow-[0_0_25px_rgba(212,175,55,0.4)] hover:shadow-[0_0_30px_rgba(212,175,55,0.7)] active:scale-95 transition-all"
+                >
+                  <Phone className="w-4 h-4 fill-current" />
+                  <span>Call Now: (718) 693-9913</span>
+                </a>
 
-      <div id="testimonial-highlight-skip" data-webild-section="TestimonialHighlightSkip" data-webild-section-id="TestimonialHighlightSkip-1" data-section="testimonial-highlight-skip">
+                <a
+                  href="#location"
+                  className="px-6 py-3.5 rounded bg-neutral-900 hover:bg-neutral-800 border border-neutral-700 text-neutral-200 hover:text-white font-extrabold text-sm uppercase tracking-wider flex items-center gap-2 active:scale-95 transition-all"
+                >
+                  <Navigation className="w-4 h-4 text-amber-400" />
+                  <span>Get Directions</span>
+                </a>
+              </div>
+
+              {/* Trust highlights */}
+              <div className="grid grid-cols-3 gap-4 pt-6 border-t border-neutral-800/80 w-full max-w-lg">
+                <div className="flex flex-col">
+                  <span className="font-mono text-xl font-bold text-amber-400">20+ YRS</span>
+                  <span className="text-xs text-neutral-400">Flatbush Experience</span>
+                </div>
+                <div className="flex flex-col">
+                  <span className="font-mono text-xl font-bold text-amber-400">100%</span>
+                  <span className="text-xs text-neutral-400">Color Match</span>
+                </div>
+                <div className="flex flex-col">
+                  <span className="font-mono text-xl font-bold text-amber-400">FREE</span>
+                  <span className="text-xs text-neutral-400">Written Estimates</span>
+                </div>
+              </div>
+            </div>
+
+            {/* Right Column: Speedometer Animation Centerpiece */}
+            <div className="lg:col-span-5 flex flex-col items-center justify-center">
+              <div className="relative p-6 rounded-2xl bg-neutral-900/40 border border-neutral-800/80 backdrop-blur-sm shadow-2xl w-full flex flex-col items-center">
+                <div className="mb-4 text-center">
+                  <span className="text-xs font-mono font-bold tracking-widest text-amber-400 uppercase flex items-center justify-center gap-1.5">
+                    <Sparkles className="w-3.5 h-3.5" /> MECHANICAL PRECISION
+                  </span>
+                </div>
+
+                {/* The Custom Speedometer Animation */}
+                <SpeedometerAnimation initialSpeed={90} className="w-full" />
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+
+      {/* ─── Quick Services Preview (Clean 2-Column Preview) ─── */}
+      <section id="services-preview" className="py-16 sm:py-24 bg-[#0d1117] border-b border-neutral-800">
+        <div className="w-[var(--container)] mx-auto">
+          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+            <div>
+              <span className="text-xs font-mono text-amber-400 font-bold uppercase tracking-widest">WHAT WE DO BEST</span>
+              <h2 className="font-[family-name:var(--font-heading)] text-3xl sm:text-4xl lg:text-5xl uppercase tracking-tight text-foreground mt-1">
+                Precision Auto Body & Spray Services
+              </h2>
+            </div>
+
+            <Link
+              to="/services"
+              className="inline-flex items-center gap-2 text-sm font-bold uppercase text-amber-400 hover:text-amber-300 transition-colors group"
+            >
+              <span>View All Services</span>
+              <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+            </Link>
+          </div>
+
+          {/* Clean 2-Column Preview Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+            {/* Column 1: Professional Spray Shop */}
+            <div className="group rounded-xl p-8 bg-neutral-900/60 border border-neutral-800 hover:border-amber-500/40 transition-all flex flex-col justify-between">
+              <div>
+                <div className="w-12 h-12 rounded bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 mb-6 group-hover:bg-amber-500 group-hover:text-black transition-all">
+                  <Paintbrush className="w-6 h-6" />
+                </div>
+
+                <h3 className="font-[family-name:var(--font-heading)] text-2xl uppercase text-foreground mb-3">
+                  Professional Spray Shop & Paint Booth
+                </h3>
+
+                <p className="text-neutral-300 text-sm leading-relaxed mb-6 font-sans">
+                  Factory-grade computerized paint matching, full-body panel resprays, clear-coat restoration, and flawless refinishing using high-bake spray technology for a showroom shine.
+                </p>
+
+                <ul className="space-y-2.5 text-xs font-medium text-neutral-300 mb-8">
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                    <span>Computerized factory color matching</span>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                    <span>Full body resprays & custom paint refinishing</span>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                    <span>Clear-coat, scratch, and surface polish</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <Link
+                  to="/services"
+                  className="w-full py-3 rounded bg-neutral-800 hover:bg-amber-500 hover:text-black text-amber-400 font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-all"
+                >
+                  <span>Explore Spray Shop</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              </div>
+            </div>
+
+            {/* Column 2: Collision & Fender Repair */}
+            <div className="group rounded-xl p-8 bg-neutral-900/60 border border-neutral-800 hover:border-amber-500/40 transition-all flex flex-col justify-between">
+              <div>
+                <div className="w-12 h-12 rounded bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 mb-6 group-hover:bg-amber-500 group-hover:text-black transition-all">
+                  <Hammer className="w-6 h-6" />
+                </div>
+
+                <h3 className="font-[family-name:var(--font-heading)] text-2xl uppercase text-foreground mb-3">
+                  Collision, Body & Fender Repair
+                </h3>
+
+                <p className="text-neutral-300 text-sm leading-relaxed mb-6 font-sans">
+                  Precision structural realignment, frame straightening, fender and bumper replacement, dent removal, and complete post-accident restoration for vehicles of all makes and models.
+                </p>
+
+                <ul className="space-y-2.5 text-xs font-medium text-neutral-300 mb-8">
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                    <span>Precision frame straightening & structural alignment</span>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                    <span>Bumper, fender, and quarter panel replacement</span>
+                  </li>
+                  <li className="flex items-center gap-2">
+                    <CheckCircle2 className="w-4 h-4 text-amber-400 shrink-0" />
+                    <span>Dent removal & insurance claim assistance</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div>
+                <Link
+                  to="/services"
+                  className="w-full py-3 rounded bg-neutral-800 hover:bg-amber-500 hover:text-black text-amber-400 font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-2 transition-all"
+                >
+                  <span>Explore Collision Services</span>
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ─── "Easy to Find" Location & Navigation Banner ─── */}
+      <section id="location" className="py-16 sm:py-24 bg-[#080b10] relative overflow-hidden border-b border-neutral-800">
+        <div className="w-[var(--container)] mx-auto relative z-10">
+          <div className="rounded-2xl bg-neutral-900/80 border border-amber-500/30 p-8 sm:p-12 shadow-2xl relative overflow-hidden">
+            {/* Ambient accent background glow */}
+            <div className="absolute top-0 right-0 w-80 h-80 bg-amber-500/10 rounded-full blur-3xl pointer-events-none" />
+
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              {/* Location Text Details */}
+              <div className="lg:col-span-7 space-y-4">
+                <div className="inline-flex items-center gap-2 text-xs font-mono font-bold tracking-widest text-amber-400 uppercase">
+                  <MapPin className="w-4 h-4" /> BROOKLYN SHOP LOCATION
+                </div>
+
+                <h2 className="font-[family-name:var(--font-heading)] text-3xl sm:text-4xl lg:text-5xl uppercase text-foreground leading-tight">
+                  Tucked Just 2 Blocks Off Church Avenue
+                </h2>
+
+                <p className="text-neutral-300 text-base leading-relaxed font-sans">
+                  "Located right off Church Avenue in Brooklyn—turn onto Erasmus Street just two blocks off the main drag for quick drop-offs and easy shop access."
+                </p>
+
+                <div className="pt-2 flex items-center gap-3">
+                  <div className="p-2.5 rounded bg-amber-500/10 border border-amber-500/30 text-amber-400">
+                    <MapPin className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <span className="block text-xs text-neutral-400 uppercase font-mono">Official Shop Address</span>
+                    <span className="text-lg font-bold text-foreground font-mono">10 Erasmus St, Brooklyn, NY 11226</span>
+                  </div>
+                </div>
+              </div>
+
+              {/* Side-by-Side Navigation Buttons */}
+              <div className="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-4">
+                <a
+                  href="https://www.google.com/maps/search/?api=1&query=10+Erasmus+St,+Brooklyn,+NY+11226"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="w-full py-4 px-6 rounded bg-amber-500 hover:bg-amber-400 text-black font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-3 shadow-[0_0_20px_rgba(212,175,55,0.4)] hover:shadow-[0_0_25px_rgba(212,175,55,0.7)] active:scale-95 transition-all"
+                >
+                  <Navigation className="w-4 h-4 fill-current" />
+                  <span>Open in Google Maps</span>
+                </a>
+
+                <a
+                  href="https://maps.apple.com/?q=10+Erasmus+St,+Brooklyn,+NY+11226"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="w-full py-4 px-6 rounded bg-neutral-800 hover:bg-neutral-700 border border-neutral-700 text-white font-extrabold text-xs uppercase tracking-wider flex items-center justify-center gap-3 active:scale-95 transition-all"
+                >
+                  <Navigation className="w-4 h-4 text-amber-400" />
+                  <span>Open in Apple Maps</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* ─── Customer Testimonials ─── */}
+      <section className="py-16 bg-[#0d1117] border-b border-neutral-800">
         <TestimonialHighlightSkip
-          title="What Our Customers Say"
+          title="What Brooklyn Drivers Say"
           ariaLabel="Customer testimonials for Major Queens Body & Fender Corp"
           interval={6000}
           items={[
             {
               name: "Liam Foster",
-              role: "20-Year Customer",
-              quote: "Been coming here for over 20 years, *impeccable work* and great customer service!",
+              role: "20-Year Flatbush Customer",
+              quote: "Been coming to Erasmus St for over 20 years. *Impeccable collision work*, factory paint matching, and great customer service!",
               imageSrc: "https://img.b2bpic.net/free-photo/happy-woman-signing-paperwork-auto-repair-shop-looking-camera_637285-11547.jpg",
               imageAlt: "customer reviewing paperwork with mechanic"
             },
             {
               name: "Hannah Morales",
               role: "Brooklyn Resident",
-              quote: "*Reliable, honest*, and experienced team that explains everything clearly.",
+              quote: "*Reliable, honest*, and experienced body shop. They explained the fender repair options clearly and finished on schedule.",
               imageSrc: "https://img.b2bpic.net/free-photo/female-mechanic-white-shirt-coverall-repairing-engine_7502-4404.jpg",
               imageAlt: "Female mechanic in white shirt and coverall repairing engine"
             },
             {
               name: "Kevin Carter",
               role: "Local Driver",
-              quote: "Excellent professional service. Very clear explanations of what was needed and *fair prices*.",
+              quote: "Excellent professional service just two blocks off Church Ave. Clear price breakdowns and *flawless respray finish*.",
               imageSrc: "https://img.b2bpic.net/free-photo/mechanics-repairing-car-workshop_329181-11840.jpg",
               imageAlt: "Mechanics repairing a car in the workshop"
-            },
-            {
-              name: "Imogen Henderson",
-              role: "Flatbush Resident",
-              quote: "Great price, fast service, the guys working here were really kind. *Highly recommend*.",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-people-looking-car_23-2150171244.jpg",
-              imageAlt: "Side view people looking at car"
-            },
-            {
-              name: "James Patel",
-              role: "Repeat Client",
-              quote: "Major is a professional, and his team *gets the job done right* every single time.",
-              imageSrc: "https://img.b2bpic.net/free-photo/be-careful-time-woman-auto-salon-with-employee-blue-uniform-taking-her-repaired-car-back_146671-16123.jpg",
-              imageAlt: "Be careful next time. Woman in the auto salon with employee in blue uniform taking her repaired car back"
             }
           ]}
         />
-      </div>
+      </section>
 
-      <div id="faq-highlight-rows" data-webild-section="FaqHighlightRows" data-webild-section-id="FaqHighlightRows-1" data-section="faq-highlight-rows">
+      {/* ─── FAQ Section ─── */}
+      <section className="py-16 bg-[#080b10] border-b border-neutral-800">
         <FaqHighlightRows
           title="Frequently asked questions"
           items={[
             {
               title: "How do I get an estimate for my vehicle?",
-              description: "Call us directly at (718) 693-9913 or bring your car to our shop at 10 Erasmus St, Brooklyn, NY 11226. We inspect the damage and discuss repair options."
+              description: "Call us directly at (718) 693-9913 or bring your car to our shop at 10 Erasmus St, Brooklyn, NY 11226 (2 blocks off Church Ave). We inspect damage free of charge."
             },
             {
-              title: "Are your collision repair estimates completely free?",
-              description: "Yes, we evaluate all necessary fender and body repairs at no charge, providing clear upfront pricing before any work begins."
+              title: "Are your collision & fender estimates free?",
+              description: "Yes, we evaluate all necessary structural, body, and paint repairs with zero obligation and provide clear written pricing upfront."
             },
             {
-              title: "Do you offer precise factory paint matching?",
-              description: "Yes, our technicians match factory paint codes precisely for all car makes and models, restoring your vehicle's original seamless finish."
+              title: "Do you provide exact factory color matching?",
+              description: "Yes, we use computerized paint matching technology to match factory paint codes for all auto makes and models perfectly."
             },
             {
-              title: "How long does body repair or paint work take?",
-              description: "Turnaround depends on the scope of collision or fender damage. We provide clear timeframes upon inspection and work efficiently to get you back on the road."
+              title: "Where is the shop located in Brooklyn?",
+              description: "We are located at 10 Erasmus St, Brooklyn, NY 11226—just two blocks off Church Avenue in Flatbush for easy drop-off and pickup."
             }
           ]}
           ariaLabel="Frequently Asked Questions"
         />
-      </div>
+      </section>
 
-      <div id="cta-checker-flag-1" data-webild-section="CtaCheckerFlag" data-webild-section-id="CtaCheckerFlag-1" data-section="cta-checker-flag-1">
+      {/* ─── Bottom CTA Checker Flag Banner ─── */}
+      <div id="cta">
         <CtaCheckerFlag
           title="Ready to repair your car with us today?"
           primaryCta={{
             text: "Call (718) 693-9913",
-            href: "tel:7186939913"
+            href: "tel:+17186939913"
           }}
           secondaryCta={{
             text: "Get Directions",
-            href: "https://maps.google.com/?q=10+Erasmus+St,+Brooklyn,+NY+11226"
+            href: "https://www.google.com/maps/search/?api=1&query=10+Erasmus+St,+Brooklyn,+NY+11226"
           }}
         />
       </div>

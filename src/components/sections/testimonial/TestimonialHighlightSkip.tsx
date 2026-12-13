@@ -77,7 +77,7 @@ const TestimonialHighlightSkip = ({ title, items, interval = 7, ariaLabel, class
         <motion.div
           initial={reduce ? false : { opacity: 0, y: kit.distance }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, margin: "0px 0px -10% 0px" }}
+          viewport={{ once: true, margin: "" }}
           transition={{ duration: 0.8, ease: kit.ease }}
           className="grid grid-cols-1 gap-x-[var(--gap)] gap-y-8 lg:grid-cols-12"
         >
